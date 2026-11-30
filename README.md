@@ -12,9 +12,9 @@
 
 ### 🧠 About me
 - 🎓 Studying **Information Systems Management (Wirtschaftsinformatik)** at **TU Berlin**, based in Berlin
-- 🤖 Focused on **Machine Learning**, **AI systems** and **data cleaning** — because models are only as good as their data
+- 🤖 Focused on **Machine Learning**, **AI systems** and **data cleaning** 
 - 🧹 Bachelor's thesis: *A Multi-dimensional Evaluation of Rule-based and ML-driven Data Quality Assessment Tools* (DIMA group, TU Berlin)
-- 🛠️ Working student in tech support at **CarOnSale**: reproducing issues, documenting them for engineering, and automating support workflows
+
 
 ### 🔭 Featured project
 **[DataQualityTools-benchmark](https://github.com/ghassena94/DataQualityTools-benchmark-bachelor-thesis-)**: a benchmark of rule-based vs. ML-driven error-detection tools on the REIN pipeline, including an integration of **Great Expectations** as a unified rule-based detector.
